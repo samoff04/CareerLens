@@ -4,6 +4,16 @@ CareerLens is an AI-powered job recommendation system that suggests relevant job
 
 ---
 
+## Features
+
+- Hybrid recommendation engine
+- Semantic job matching using NLP
+- REST API using FastAPI
+- Interactive UI using Streamlit
+- Modular ML pipeline
+
+---
+
 ## Overview
 
 The system recommends jobs by analyzing textual similarity between user input and job descriptions. It combines:
@@ -15,16 +25,6 @@ The system recommends jobs by analyzing textual similarity between user input an
 ---
 
 ![alt text](demo.png)
-
----
-
-## Features
-
-- Hybrid recommendation engine
-- Semantic job matching using NLP
-- REST API using FastAPI
-- Interactive UI using Streamlit
-- Modular ML pipeline
 
 ---
 
@@ -139,7 +139,6 @@ Due to size constraints, the dataset is not included in this repository.
 - Resume parsing and matching
 - Skill gap analysis
 - Authentication system
-- Cloud deployment
 - FAISS vector search integration
 
 ---
